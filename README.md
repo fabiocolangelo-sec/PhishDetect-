@@ -1,19 +1,14 @@
-# PhishDetect – Detector de Phishing
+# 🛡️ PhishDetect – Detector de Phishing
 
-Ferramenta educacional em Python para análise estática de URLs. O projeto usa
-Streamlit, Pandas, Plotly e Pytest para apresentar sinais heurísticos,
-pontuação de risco, histórico e dashboard.
+Ferramenta educacional em Python para análise estática de URLs. O projeto utiliza Streamlit, Pandas, Plotly e Pytest para apresentar sinais heurísticos, pontuação de risco, histórico e dashboard.
 
-> Esta ferramenta não confirma que uma URL é segura ou maliciosa. Ausência de
-> sinais suspeitos não significa segurança. O PhishDetect não substitui soluções
-> profissionais de segurança.
+> Esta ferramenta não confirma que uma URL é segura ou maliciosa. A ausência de sinais suspeitos não significa segurança. O PhishDetect não substitui soluções profissionais de segurança.
 
 ## Avisos importantes
 
 - Nenhum link é acessado automaticamente.
 - Downloads, scripts e conteúdos das URLs não são executados.
-- Nenhuma URL é armazenada em arquivo por padrão; o histórico fica apenas na
-  sessão do Streamlit.
+- Nenhuma URL é armazenada em arquivo por padrão; o histórico fica apenas na sessão do Streamlit.
 - O projeto não coleta dados pessoais desnecessários.
 - Os testes usam URLs fictícias reservadas para documentação.
 
@@ -38,9 +33,9 @@ PhishDetect/
 
 ## Compatibilidade com Python
 
-Use Python 3.14.6 quando disponível no ambiente. A compatibilidade das
-bibliotecas depende da publicação de wheels/builds compatíveis com essa versão;
-antes da execução, valide:
+Use Python 3.14.6 quando disponível no ambiente. A compatibilidade das bibliotecas depende da disponibilidade de versões compatíveis.
+
+Valide a instalação:
 
 ```powershell
 python --version
@@ -48,14 +43,7 @@ python -m pip --version
 python -m pip install --dry-run -r requirements.txt
 ```
 
-Se alguma dependência ainda não tiver suporte para a versão instalada, use um
-ambiente virtual com uma versão suportada pelas bibliotecas e registre a
-limitação em vez de afirmar compatibilidade automática. O código não depende
-de recursos exclusivos do Python 3.14.
-
 ## Instalação no Windows
-
-Na pasta do projeto:
 
 ```powershell
 py -3.14 -m venv .venv
@@ -64,23 +52,13 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-Se a política do PowerShell bloquear a ativação:
-
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\.venv\Scripts\Activate.ps1
-```
-
-Alternativamente, ative o ambiente com `.\.venv\Scripts\activate.bat` no
-Prompt de Comando.
-
 ## Executar
 
 ```powershell
 streamlit run app.py
 ```
 
-Abra a URL exibida pelo Streamlit, normalmente `http://localhost:8501`.
+Abra o endereço exibido pelo Streamlit, normalmente `http://localhost:8501`.
 
 ## Executar testes
 
@@ -95,28 +73,30 @@ python -m pytest
 - `https://um.dois.tres.quatro.cinco.example.test/`
 - `https://bit.ly/ficticio`
 
-Os exemplos `.test` e o endereço IPv4 reservados são adequados para testes
-documentais e não representam destinos autorizados para navegação.
+Os exemplos `.test` e o endereço IPv4 reservado são adequados para testes documentais e não representam destinos autorizados para navegação.
 
 ## Funcionalidades
 
-- validação de esquema e formato básico;
-- detecção de domínio IP;
-- heurística de excesso de subdomínios;
-- palavras suspeitas;
-- lista estática de encurtadores conhecidos;
-- verificação do uso de HTTPS;
-- pontuação e classificação baixo/médio/alto;
-- histórico da sessão e dashboard;
-- exportação do histórico em CSV.
-
+- Validação de esquema e formato básico.
+- Detecção de domínio IP.
+- Heurística de excesso de subdomínios.
+- Identificação de palavras suspeitas.
+- Lista estática de encurtadores conhecidos.
+- Verificação do uso de HTTPS.
+- Pontuação e classificação de risco baixo, médio e alto.
+- Histórico da sessão e dashboard.
+- Exportação do histórico em CSV.
 
 ## Demonstração da aplicação
 
-### Resultado da análise de URL
+![PhishDetect - Captura da aplicação](assets/PhishDetect%20assets.png)
 
-![Resultado da análise](assets/resultado-analise.png)
+## Autor
 
-### Histórico e dashboard
+Fabio Colangelo
 
-![Histórico e dashboard](assets/dashboard-historico.png)
+GitHub: https://github.com/fabiocolangelo-sec
+
+---
+
+*Projeto educacional desenvolvido para estudos e demonstração de conhecimentos em Python e cibersegurança.*
