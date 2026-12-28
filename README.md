@@ -110,4 +110,13 @@ documentais e não representam destinos autorizados para navegação.
 - histórico da sessão e dashboard;
 - exportação do histórico em CSV.
 
-Nada neste projeto publica conteúdo no GitHub ou realiza operações remotas.
+
+## Demonstração da aplicação
+
+### Resultado da análise de URL
+
+![Resultado da análise](assets/resultado-analise.png)
+
+### Histórico e dashboard
+
+![Histórico e dashboard](assets/dashboard-historico.png)
